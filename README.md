@@ -8,7 +8,6 @@ A **read-only** tool that scans an Azure subscription for wasted resources, attr
 
 It never creates, changes, stops or deletes anything in Azure.
 
-![Run output](docs/images/run-output.png)
 
 ## Why this exists
 
@@ -69,7 +68,6 @@ Exit code: 0
 
 A sample report (synthetic data, includes a partial-failure example): [`docs/sample-report/report.md`](docs/sample-report/report.md)
 
-![Report preview](docs/images/report-preview.png)
 
 ## What it detects
 
